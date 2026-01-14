@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "requestId": "trace_x9y8z7w6v5u4t3s2",
+        "endpoint": "/api/v1/products/search",
+        "timestamp": "2024-01-14T14:35:22Z",
+        "status": "ERROR"
+    },
+    "services": [
+        {
+            "id": "api-gateway",
+            "name": "API Gateway"
+        },
+        {
+            "id": "search-service",
+            "name": "Search Service"
+        },
+        {
+            "id": "recommendation-engine",
+            "name": "Recommendation Engine"
+        },
+        {
+            "id": "pricing-service",
+            "name": "Pricing Service"
+        },
+        {
+            "id": "cdn",
+            "name": "CDN"
+        }
+    ],
+    "segments": [
+        {
+            "serviceId": "api-gateway",
+            "durationMs": 10,
+            "breakdown": {
+                "network": 6,
+                "cpu": 4
+            }
+        },
+        {
+            "serviceId": "search-service",
+            "durationMs": 1850,
+            "breakdown": {
+                "network": 25,
+                "cpu": 350,
+                "db": 975,
+                "externalCall": 500
+            }
+        },
+        {
+            "serviceId": "recommendation-engine",
+            "durationMs": 520,
+            "breakdown": {
+                "cpu": 420,
+                "externalCall": 100
+            }
+        },
+        {
+            "serviceId": "pricing-service",
+            "durationMs": 245,
+            "breakdown": {
+                "network": 15,
+                "cpu": 50,
+                "db": 130,
+                "externalCall": 50
+            }
+        },
+        {
+            "serviceId": "cdn",
+            "durationMs": 45,
+            "breakdown": {
+                "network": 40,
+                "cpu": 5
+            }
+        }
+    ]
+}

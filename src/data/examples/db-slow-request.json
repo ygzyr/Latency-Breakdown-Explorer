@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "requestId": "trace_7f8a9b2c3d4e5f6g",
+        "endpoint": "/api/v1/orders/checkout",
+        "timestamp": "2024-01-14T14:30:15Z",
+        "status": "SLOW"
+    },
+    "services": [
+        {
+            "id": "api-gateway",
+            "name": "API Gateway"
+        },
+        {
+            "id": "auth-service",
+            "name": "Auth Service"
+        },
+        {
+            "id": "order-service",
+            "name": "Order Service"
+        },
+        {
+            "id": "payment-gateway",
+            "name": "Payment Gateway"
+        },
+        {
+            "id": "notification-service",
+            "name": "Notification Service"
+        }
+    ],
+    "segments": [
+        {
+            "serviceId": "api-gateway",
+            "durationMs": 12,
+            "breakdown": {
+                "network": 8,
+                "cpu": 4
+            }
+        },
+        {
+            "serviceId": "auth-service",
+            "durationMs": 45,
+            "breakdown": {
+                "network": 15,
+                "cpu": 10,
+                "db": 20
+            }
+        },
+        {
+            "serviceId": "order-service",
+            "durationMs": 890,
+            "breakdown": {
+                "network": 20,
+                "cpu": 50,
+                "db": 780,
+                "externalCall": 40
+            }
+        },
+        {
+            "serviceId": "payment-gateway",
+            "durationMs": 245,
+            "breakdown": {
+                "network": 180,
+                "cpu": 65
+            }
+        },
+        {
+            "serviceId": "notification-service",
+            "durationMs": 55,
+            "breakdown": {
+                "network": 30,
+                "cpu": 15,
+                "externalCall": 10
+            }
+        }
+    ]
+}
